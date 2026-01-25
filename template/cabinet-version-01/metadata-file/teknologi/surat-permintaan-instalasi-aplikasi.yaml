@@ -1,0 +1,21 @@
+title: "Surat Permintaan Aplikasi"
+senders:
+  names: ""
+  divis: ""
+  phone: ""
+  addrs: ""
+continu:
+  divis: ""
+  names: ""
+  addrs: ""
+  phone: ""
+account:
+  ident: "
+  expir: ""
+package:
+  packs: ""
+  accse: ""
+approva:
+  publi: true
+  appro: ""
+  dates: ""

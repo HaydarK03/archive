@@ -1,0 +1,23 @@
+title: "Invoice"
+marketers:
+  names: ""
+  addrs: ""
+  numbr: ""
+  insts: ""
+receiver:
+  names: ""
+  numbr: ""
+  insts: ""
+accounts:
+  ident: "
+  accou: ""
+  expir: ""
+  valua: ""
+  currn: ""
+packages:
+  packs: ""
+  accse: ""
+approval:
+  publi: true
+  appro: ""
+  dates: ""

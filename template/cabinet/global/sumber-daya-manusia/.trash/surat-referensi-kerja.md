@@ -1,0 +1,29 @@
+  
+#### SURAT REFERENSI KERJA 
+012/(kode perusahaan)-SRK/28.IV/2024
+
+Kepada yang berkepentingan,  
+Hal	: Surat Referensi Kerja
+
+Dengan ini kami (instansi)menyatakan bahwa :
+
+Nama		: \[ganti nama\]   
+Posisis 	: \[ganti posisi\]
+
+Telah benar-benar bekerja pada perusahaan kami (instansi) dalam kurun waktu : 
+
+***6 November 2023 sampai dengan 25 November 2024***
+
+Yang bersangkutan telah memberikan kontribusi yang baik bagi (instansi) dan selama bergabung tidak pernah melakukan tindakan yang merugikan.
+
+Kami berterima kasih atas segala kerjasama yang diberikan dan semoga yang bersangkutan dapat lebih sukses dimasa datang.
+
+	
+
+| Jakarta, 28 November 2024 |
+| :-----------------------: |
+|      **Hormat Kami**      |
+|                           |
+|          (nama)           |
+|         (jabatan)         |
+

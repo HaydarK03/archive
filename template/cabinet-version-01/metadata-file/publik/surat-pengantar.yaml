@@ -1,0 +1,22 @@
+title: "Surat Pengantar"
+senders:
+  names: ""
+  addrs: ""
+  numbr: ""
+  insts: ""
+customers:
+  names: ""
+  insts: ""
+  addrs: ""
+  numbr: ""
+accounts:
+  ident: ""
+  accou: ""
+  expir: ""
+packages:
+  packs: ""
+  accse: ""
+approval:
+  publi: true
+  appro: ""
+  dates: ""

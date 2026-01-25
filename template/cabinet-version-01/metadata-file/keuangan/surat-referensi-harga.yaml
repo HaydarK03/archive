@@ -1,0 +1,24 @@
+title: "Surat Referensi Harga"
+senders:
+  names: ""
+  addrs: ""
+  numbr: ""
+  divis: ""
+receiver:
+  names: ""
+  addrs: ""
+  numbr: ""
+  divis: ""
+accounts:
+  ident: "
+  accou: ""
+  expir: ""
+  valua: ""
+  currn: ""
+packages:
+  packs: ""
+  accse: ""
+approval:
+  publi: true
+  appro: ""
+  dates: ""

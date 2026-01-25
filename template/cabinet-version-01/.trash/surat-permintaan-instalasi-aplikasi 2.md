@@ -1,0 +1,9 @@
+---
+teknologi: 
+title: 
+identifier: 
+access: 
+publisher: 
+expiration: 
+approval:
+---

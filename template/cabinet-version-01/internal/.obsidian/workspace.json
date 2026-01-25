@@ -1,0 +1,222 @@
+{
+  "main": {
+    "id": "0e4b957f84a54b91",
+    "type": "split",
+    "children": [
+      {
+        "id": "ddaa3e40e636ee90",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "37ed164fa3fdce7e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "production/template/laman-toko.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "laman-toko"
+            }
+          },
+          {
+            "id": "065759e5842dcd47",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "marketing/template/company-profile.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "company-profile"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "da68b663204f3839",
+    "type": "split",
+    "children": [
+      {
+        "id": "d88b6a9c7da58d55",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d3f656b0c1b89645",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "6bced56ff39fafc9",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "10eb72747b7c2814",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "6188b7dd9cca2a1d",
+    "type": "split",
+    "children": [
+      {
+        "id": "a5b6c6843692bab0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fa9a709ad59865eb",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "8c2456bcbccd648e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "e99e136d00a6cc02",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "6947bfc5fa5bb0e2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "065759e5842dcd47",
+  "lastOpenFiles": [
+    "production/template/form-dokumentasi.md",
+    "production/template/laman-toko.md",
+    "production/protocol-production.md",
+    "protocol-sharing-file-over-division.md",
+    "production/template/produk-knowledge.md",
+    "production/template/regulasi-produk.md",
+    "production/template/pengajuan-penambahan-layanan.md",
+    "production/template/laman-produk.md",
+    "production/template/laman-layanan.md",
+    "production/template/evaluasi-layanan-atau-produk.md",
+    "marketing/template/brief-kampanye.md",
+    "marketing/template/company-profile.md",
+    "marketing/template/direct-marketing-plan.md",
+    "marketing/template/dokumen-teknis-campaign.md",
+    "marketing/template/draft-konten-kampanye.md",
+    "marketing/template/kontrak-kemitraan.md",
+    "marketing/template/laporan-hasil-kampanye.md",
+    "marketing/template/memoar-of-meeting.md",
+    "marketing/template/permintaan-anggaran-kampanye.md",
+    "marketing/template/profil-bisnis.md",
+    "marketing/template/proposal-kerja-sama.md",
+    "marketing/template/tele-marketing-plan.md",
+    "marketing/template/produk-knowledge.md",
+    "human-resource-development/protocol-human-resource-development.md",
+    "production/pengajuan-penambahan-layanan/2025/kuartal-IV/12-des",
+    "production/pengajuan-penambahan-layanan/2025/kuartal-IV/11-nov",
+    "production/pengajuan-penambahan-layanan/2025/kuartal-IV/10-okt",
+    "production/pengajuan-penambahan-layanan/2025/kuartal-II/06-jun",
+    "production/pengajuan-penambahan-layanan/2025/kuartal-II/05-mei",
+    "production/pengajuan-penambahan-layanan/2025/kuartal-II/04-apr",
+    "production/pengajuan-penambahan-layanan/2025/kuartal-I/03-mar",
+    "production/pengajuan-penambahan-layanan/2025/kuartal-I/02-feb",
+    "production/pengajuan-penambahan-layanan/2025/kuartal-I/01-jan",
+    "production/pengajuan-penambahan-layanan/2025/kuartal-III/09-sep",
+    "information-technology/protocol-information-technology.md",
+    "kode surat.md"
+  ]
+}

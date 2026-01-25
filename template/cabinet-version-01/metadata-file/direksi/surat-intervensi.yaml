@@ -1,0 +1,20 @@
+title: "Surat Intervensi"
+senders:
+  names: ""
+  addrs: ""
+  numbr: ""
+continu:
+  names: ""
+  divis: ""
+  addrs: ""
+  numbr: ""
+account:
+  ident: "
+  expir: ""
+package:
+  packs: ""
+  accse: ""
+approva:
+  publi: true
+  appro: ""
+  dates: ""

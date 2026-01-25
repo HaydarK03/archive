@@ -1,0 +1,19 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "classification": "multitext",
+    "published": "date",
+    "tanggal": "date",
+    "tanggal berlaku": "date",
+    "valuation": "text",
+    "date approval": "date",
+    "marketer": "text",
+    "access": "multitext",
+    "production": "date",
+    "release": "date",
+    "team": "multitext",
+    "keyword": "multitext"
+  }
+}

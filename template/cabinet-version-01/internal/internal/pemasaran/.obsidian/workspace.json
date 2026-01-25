@@ -1,0 +1,180 @@
+{
+  "main": {
+    "id": "770f594aeb911642",
+    "type": "split",
+    "children": [
+      {
+        "id": "33dad2b5648e9866",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "30f3e8d024bc8064",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "829dfcaa0a6d4c2e",
+    "type": "split",
+    "children": [
+      {
+        "id": "ce93682d56c15969",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5d1962ad7b5b4fb1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "20aca24fc4a32fee",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "9949bb20dc596b63",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "656f5606d0f681ee",
+    "type": "split",
+    "children": [
+      {
+        "id": "ae6bea7cd724a45f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c16e1354a1e6becb",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "protocol-marketing/protocol-marketing.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for protocol-marketing"
+            }
+          },
+          {
+            "id": "6f56e37a8cf32638",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "protocol-marketing/protocol-marketing.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from protocol-marketing"
+            }
+          },
+          {
+            "id": "ff975dbb6daaf883",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "2b93191be0673a14",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "protocol-marketing/protocol-marketing.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of protocol-marketing"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "30f3e8d024bc8064",
+  "lastOpenFiles": [
+    "Untitled.md",
+    "template/template-chating.md",
+    "template/memoar-of-meeting.md",
+    "template/company-profile.md",
+    "protocol-marketing/protocol-marketing.md",
+    "template/tele-marketing-plan.md",
+    "tele-marketing-plan",
+    "template/dokumen-teknis-campaign.md",
+    "template/direct-marketing-plan.md",
+    "protocol-marketing/06-template-chating.md"
+  ]
+}

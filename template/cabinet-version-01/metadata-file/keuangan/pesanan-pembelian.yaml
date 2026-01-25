@@ -1,0 +1,20 @@
+title: "Pesanan Pembelian"
+senders:
+  names: ""
+  divis: ""
+  phone: ""
+continua:
+  divis: ""
+  names: ""
+accounts:
+  ident: "
+  expir: ""
+  valua: ""
+  currn: ""
+packages:
+  packs: ""
+  accse: ""
+approval:
+  publi: true
+  appro: ""
+  dates: ""

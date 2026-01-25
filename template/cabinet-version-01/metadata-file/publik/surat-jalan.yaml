@@ -1,0 +1,20 @@
+title: "Surat Jalan"
+senders:
+  names: ""
+  addrs: ""
+  numbr: ""
+receiver:
+  names: ""
+  addrs: ""
+  numbr: ""
+accounts:
+  ident: "
+  accou: ""
+  expir: ""
+packages:
+  packs: ""
+  accse: ""
+approval:
+  publi: true
+  appro: ""
+  dates: ""
